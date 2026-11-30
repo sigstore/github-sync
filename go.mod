@@ -3,9 +3,9 @@ module github.com/sigstore/github-sync
 go 1.26.6
 
 require (
-	github.com/bmatcuk/doublestar/v4 v4.10.4
+	github.com/bmatcuk/doublestar/v4 v4.10.7
 	github.com/pulumi/pulumi-github/sdk/v6 v6.15.1
-	github.com/pulumi/pulumi/sdk/v3 v3.277.0
+	github.com/pulumi/pulumi/sdk/v3 v3.278.0
 	sigs.k8s.io/yaml v1.6.0
 )
 
